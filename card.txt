@@ -1,0 +1,116 @@
+<li class="products__item card">
+            <div class="card__container">
+              <img src="images/photo_1.png" class="card__image" alt="Товар Увлажняющий мусс">
+              <span class="card__category">для нормальной кожи</span>
+              <h2 class="card__name">Увлажняющий мусс</h2>
+              <p class="card__description">Глубоко увлажняют кожу лица, оставляя её мягкой и гладкой.</p>
+
+              <div class="card__compound compound">
+                <span class="compound__name">Состав:</span>
+                <ul class="compound__list">
+                  <li class="compound__item">активные натуральные комплексы</li>
+                  <li class="compound__item">витамины С, А, РР, В И Е</li>
+                  <li class="compound__item">солнцезащитные компоненты</li>
+                </ul>
+              </div>
+
+              <div class="card__price">
+                <b>Цена</b>
+                <span>2 750 ₽</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="products__item card">
+            <div class="card__container">
+              <img src="images/photo_2.png" class="card__image" alt="Товар Увлажняющая маска">
+              <span class="card__category">для нормальной кожи</span>
+              <h2 class="card__name">Увлажняющая маска</h2>
+              <p class="card__description">Способствует удерживанию влаги в верхних слоях кожи.</p>
+
+              <div class="card__compound compound">
+                <span class="compound__name">Состав:</span>
+                <ul class="compound__list">
+                  <li class="compound__item">воски</li>
+                  <li class="compound__item">минералы</li>
+                  <li class="compound__item">масла</li>
+                </ul>
+              </div>
+
+              <div class="card__price">
+                <b>Цена</b>
+                <span>3 500 ₽</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="products__item card">
+            <div class="card__container">
+              <img src="images/photo_3.png" class="card__image" alt="Товар Гель для умывания">
+              <span class="card__category">для нормальной кожи</span>
+              <h2 class="card__name">Гель для умывания</h2>
+              <p class="card__description">Интенсивно очищает, не повреждает защитный барьер кожи.</p>
+
+              <div class="card__compound compound">
+                <span class="compound__name">Состав:</span>
+                <ul class="compound__list">
+                  <li class="compound__item">минералы</li>
+                  <li class="compound__item">витамины С, А, РР, В И Е</li>
+                  <li class="compound__item">солнцезащитные компоненты</li>
+                </ul>
+              </div>
+
+              <div class="card__price">
+                <b>Цена</b>
+                <span>1 650 ₽</span>
+              </div>
+            </div>
+
+          </li>
+
+          <li class="products__item card">
+            <div class="card__container">
+              <img src="images/photo_4.png" class="card__image" alt="Подарочный набор №1">
+              <span class="card__category">для нормальной кожи</span>
+              <h2 class="card__name">Подарочный набор №1</h2>
+              <p class="card__description">Набор, состоящий из увлажняющего крема и маски.</p>
+
+              <div class="card__compound compound">
+                <span class="compound__name">Состав:</span>
+                <ul class="compound__list">
+                  <li class="compound__item">воски</li>
+                  <li class="compound__item">минералы</li>
+                  <li class="compound__item">масла</li>
+                </ul>
+              </div>
+
+              <div class="card__price">
+                <b>Цена</b>
+                <span>7 520 ₽</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="products__item card">
+            <div class="card__container">
+             <img src="images/photo_5.png" class="card__image" alt="Подарочный набор №5">
+              <span class="card__category">для нормальной кожи</span>
+              <h2 class="card__name">Подарочный набор №5</h2>
+              <p class="card__description">Весь набор средств Invisible symphony, крем, маска, мусс и гель для умывания.
+              </p>
+
+              <div class="card__compound compound">
+                <span class="compound__name">Состав:</span>
+                <ul class="compound__list">
+                  <li class="compound__item">воски</li>
+                  <li class="compound__item">минералы</li>
+                  <li class="compound__item">масла</li>
+                </ul>
+              </div>
+
+              <div class="card__price">
+                <b>Цена</b>
+                <span>7 520 ₽</span>
+              </div>
+            </div>
+          </li>
