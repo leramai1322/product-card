@@ -47,7 +47,7 @@ function getCardCount() {
 
   if (!Number.isInteger(count) || count < 1 || count > 5) {
     alert('Введите целое число от 1 до 5');
-    return 0;
+    return getCardCount();
   }
 
   return count;
